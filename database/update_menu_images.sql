@@ -1,0 +1,11 @@
+USE pojokcoffee;
+UPDATE menu_items SET image='menu/aren-latte.jpg'          WHERE name='Aren Latte';
+UPDATE menu_items SET image='menu/americano.jpg'           WHERE name='Americano';
+UPDATE menu_items SET image='menu/cappuccino.jpg'          WHERE name='Cappuccino';
+UPDATE menu_items SET image='menu/caramel-macchiato.jpg'   WHERE name='Caramel Macchiato';
+UPDATE menu_items SET image='menu/matcha-strawberry.jpg'   WHERE name='Matcha Strawberry';
+UPDATE menu_items SET image='menu/chocolate-hazelnut.jpg'  WHERE name='Chocolate Hazelnut';
+UPDATE menu_items SET image='menu/lemon-tea.jpg'           WHERE name='Lemon Tea';
+UPDATE menu_items SET image='menu/croissant-butter.jpg'    WHERE name='Croissant Butter';
+UPDATE menu_items SET image='menu/roti-bakar-cokelat.jpg'  WHERE name='Roti Bakar Cokelat';
+UPDATE menu_items SET image='menu/donat-gula.jpg' WHERE name='Donat Gula';
